@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZASRAP100_01",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZASRAP100_01",
+  "sapObjectType": "ZASRAP100_01",
+  "rootNode": true
+}

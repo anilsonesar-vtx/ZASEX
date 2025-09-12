@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZASRAP100_C_TRAVELTP_01'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZASRAP100_C_TRAVELTP_01'
+  }
+}
+define service ZASRAP100_UI_TRAVEL_01 provider contracts odata_v4_ui {
+  expose ZASRAP100_C_TRAVELTP_01 as Travel;
+}
